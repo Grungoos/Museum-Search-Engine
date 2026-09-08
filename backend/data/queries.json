@@ -1,0 +1,152 @@
+[
+  {
+    "query_id": "Q01",
+    "query_text": "portrait",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q02",
+    "query_text": "woman",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q03",
+    "query_text": "horse",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q04",
+    "query_text": "vessel",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q05",
+    "query_text": "landscape",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q06",
+    "query_text": "interior",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q07",
+    "query_text": "sculpture",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q08",
+    "query_text": "textile",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q09",
+    "query_text": "battle",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q10",
+    "query_text": "manuscript",
+    "query_type": "single_concept"
+  },
+  {
+    "query_id": "Q11",
+    "query_text": "portrait of a woman",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q12",
+    "query_text": "ceramic vessel",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q13",
+    "query_text": "bronze sculpture",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q14",
+    "query_text": "blue composition",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q15",
+    "query_text": "seated woman",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q16",
+    "query_text": "sculpture of a head",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q17",
+    "query_text": "mountain landscape",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q18",
+    "query_text": "two figures",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q19",
+    "query_text": "geometric pattern",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q20",
+    "query_text": "floral pattern",
+    "query_type": "simple_specification"
+  },
+  {
+    "query_id": "Q21",
+    "query_text": "man wearing red clothing",
+    "query_type": "compositional"
+  },
+  {
+    "query_id": "Q22",
+    "query_text": "blue ceramic vessel",
+    "query_type": "compositional"
+  },
+  {
+    "query_id": "Q23",
+    "query_text": "person riding a horse",
+    "query_type": "compositional"
+  },
+  {
+    "query_id": "Q24",
+    "query_text": "person playing a musical instrument",
+    "query_type": "compositional"
+  },
+  {
+    "query_id": "Q25",
+    "query_text": "woman holding a child",
+    "query_type": "compositional"
+  },
+  {
+    "query_id": "Q26",
+    "query_text": "group of people around a table",
+    "query_type": "compositional"
+  },
+  {
+    "query_id": "Q27",
+    "query_text": "two figures facing each other",
+    "query_type": "compositional"
+  },
+  {
+    "query_id": "Q28",
+    "query_text": "person kneeling before another figure",
+    "query_type": "compositional"
+  },
+  {
+    "query_id": "Q29",
+    "query_text": "small figure in the background of a landscape",
+    "query_type": "compositional"
+  },
+  {
+    "query_id": "Q30",
+    "query_text": "person in an interior",
+    "query_type": "compositional"
+  }
+]

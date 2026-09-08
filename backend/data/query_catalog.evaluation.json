@@ -1,0 +1,671 @@
+{
+  "schema_version": "1.0",
+  "catalog_id": "muse_text_queries_v1",
+  "catalog_version": "1.0",
+  "status": "frozen",
+  "language": "en",
+  "query_count": 30,
+  "created_for_experiment": "muse_bachelor_main_v1",
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query_text": "portrait",
+      "query_type": "single_concept",
+      "information_need": "Find images whose primary visual purpose is the depiction of an identifiable or individualized person.",
+      "relevance_criteria": {
+        "3": "Clear portrait depiction in which an individual person or portrait subject is the primary visual focus.",
+        "2": "Portrait-like depiction, bust, group portrait, or full-length likeness in which the portrait function is clear but less exclusive.",
+        "1": "A person is visible, but the image primarily represents a narrative scene, action, or another subject rather than a portrait.",
+        "0": "No visually recognizable portrait subject."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q02",
+      "query_text": "woman",
+      "query_type": "single_concept",
+      "information_need": "Find images containing a visually recognizable adult female person or figure.",
+      "relevance_criteria": {
+        "3": "A clearly recognizable woman is the primary or dominant subject.",
+        "2": "One or more clearly recognizable women are present but are not the sole or dominant subject.",
+        "1": "A possibly female or feminine figure is present, but the identification is uncertain or visually weak.",
+        "0": "No visually recognizable woman."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q03",
+      "query_text": "horse",
+      "query_type": "single_concept",
+      "information_need": "Find images containing a visually recognizable horse.",
+      "relevance_criteria": {
+        "3": "A horse is clearly visible and forms a primary image subject.",
+        "2": "A horse is clearly visible but is secondary within a larger scene.",
+        "1": "An equine or horse-like form is suggested, but identification is uncertain or highly fragmentary.",
+        "0": "No horse is visible."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q04",
+      "query_text": "vessel",
+      "query_type": "single_concept",
+      "information_need": "Find images containing a vessel or container-shaped object.",
+      "relevance_criteria": {
+        "3": "A vessel such as a vase, jar, bowl, cup, amphora, or comparable container is the primary object.",
+        "2": "A vessel is clearly present but is secondary or shown among several objects.",
+        "1": "A container-like form is visible, but its function as a vessel is uncertain.",
+        "0": "No vessel is visible."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q05",
+      "query_text": "landscape",
+      "query_type": "single_concept",
+      "information_need": "Find images in which a natural or cultivated landscape forms the main visual setting.",
+      "relevance_criteria": {
+        "3": "Landscape is the primary subject of the image.",
+        "2": "A clearly recognizable landscape forms a substantial setting but shares attention with figures, architecture, or action.",
+        "1": "Only a small or weak landscape background is visible.",
+        "0": "No meaningful landscape is visible."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q06",
+      "query_text": "interior",
+      "query_type": "single_concept",
+      "information_need": "Find images depicting an enclosed architectural interior.",
+      "relevance_criteria": {
+        "3": "A clearly recognizable interior space is the primary setting.",
+        "2": "A recognizable interior is visible but only partially or as the setting for another dominant subject.",
+        "1": "Some indoor or architectural cues are present, but the interior is ambiguous.",
+        "0": "No recognizable interior."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q07",
+      "query_text": "sculpture",
+      "query_type": "single_concept",
+      "information_need": "Find images depicting a three-dimensional sculptural work.",
+      "relevance_criteria": {
+        "3": "A sculpture or three-dimensional sculptural object is the dominant subject.",
+        "2": "A sculpture, bust, statuette, or relief is clearly visible but less dominant or partly embedded in another context.",
+        "1": "A sculptural form is suggested, but the medium or three-dimensional character is uncertain.",
+        "0": "No sculpture is visible."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q08",
+      "query_text": "textile",
+      "query_type": "single_concept",
+      "information_need": "Find images depicting a textile object or a work whose material character is clearly textile-based.",
+      "relevance_criteria": {
+        "3": "A textile, carpet, garment, fabric panel, embroidery, or comparable textile object is the dominant subject.",
+        "2": "Textile material is clearly present and visually important but not the sole subject.",
+        "1": "A textile-like surface or pattern is suggested, but the material is uncertain.",
+        "0": "No textile is visible."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q09",
+      "query_text": "battle",
+      "query_type": "single_concept",
+      "information_need": "Find images depicting an active battle or armed conflict.",
+      "relevance_criteria": {
+        "3": "Active combat between multiple participants is clearly depicted.",
+        "2": "An armed conflict, violent confrontation, or military engagement is evident, but the full battle situation is less clear.",
+        "1": "Soldiers, weapons, or military figures are present without visible active combat.",
+        "0": "No battle or armed conflict is visible."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q10",
+      "query_text": "manuscript",
+      "query_type": "single_concept",
+      "information_need": "Find images depicting a manuscript, handwritten folio, illuminated page, or manuscript book.",
+      "relevance_criteria": {
+        "3": "A handwritten or illuminated manuscript page, folio, fragment, or manuscript book is clearly the primary object.",
+        "2": "A manuscript-like page or fragment with significant handwriting or illumination is visible, but classification is less certain.",
+        "1": "A printed page, drawing, or text-bearing object is visible but does not clearly constitute a manuscript.",
+        "0": "No manuscript-like object is visible."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "single_concept",
+        "core_visual_subject"
+      ],
+      "progression_group": "Q01-Q10_single_concept",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q11",
+      "query_text": "portrait of a woman",
+      "query_type": "simple_specification",
+      "information_need": "Find portrait depictions whose subject is a woman.",
+      "relevance_criteria": {
+        "3": "A clearly recognizable woman is depicted in an unambiguous portrait.",
+        "2": "A woman is shown in a portrait-like or group-portrait context, but either the portrait function or individual prominence is less clear.",
+        "1": "Only one requirement is clearly fulfilled: either a portrait without a recognizable woman or a woman in a non-portrait scene.",
+        "0": "Neither a female subject nor a portrait depiction is present."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q12",
+      "query_text": "ceramic vessel",
+      "query_type": "simple_specification",
+      "information_need": "Find vessels that are visually recognizable as ceramic.",
+      "relevance_criteria": {
+        "3": "A vessel is clearly depicted and its ceramic material is visually evident.",
+        "2": "A vessel is clear and ceramic is highly plausible, but the material is not fully visually certain.",
+        "1": "Only one requirement is met: a vessel of uncertain material or a ceramic object that is not clearly a vessel.",
+        "0": "Neither a ceramic material nor a vessel is recognizable."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q13",
+      "query_text": "bronze sculpture",
+      "query_type": "simple_specification",
+      "information_need": "Find sculptural objects whose material is visually recognizable as bronze.",
+      "relevance_criteria": {
+        "3": "A sculpture is clearly depicted and bronze material or bronze patina is visually evident.",
+        "2": "A metallic sculpture is clear and bronze is plausible, but not completely certain from the image.",
+        "1": "Only one condition is fulfilled: a sculpture of unclear material or a bronze object that is not a sculpture.",
+        "0": "Neither sculpture nor bronze-like material is recognizable."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q14",
+      "query_text": "blue composition",
+      "query_type": "simple_specification",
+      "information_need": "Find images whose overall visual appearance is predominantly blue.",
+      "relevance_criteria": {
+        "3": "Blue clearly dominates the overall visual composition.",
+        "2": "Blue is one of the major defining colors but does not fully dominate.",
+        "1": "Blue appears only in limited areas or as minor accents.",
+        "0": "No visually meaningful blue component."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q15",
+      "query_text": "seated woman",
+      "query_type": "simple_specification",
+      "information_need": "Find images showing a woman in a seated pose.",
+      "relevance_criteria": {
+        "3": "A clearly recognizable woman is visibly seated.",
+        "2": "A woman is probably seated, but the pose is partially obscured, secondary, or slightly ambiguous.",
+        "1": "Only one requirement is clear: a woman without a seated pose or a seated figure whose gender is not recognizable as female.",
+        "0": "Neither a woman nor a seated figure is recognizable."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q16",
+      "query_text": "sculpture of a head",
+      "query_type": "simple_specification",
+      "information_need": "Find three-dimensional sculptures whose main depicted form is a human head.",
+      "relevance_criteria": {
+        "3": "A sculpted human head or bust with the head as dominant subject is clearly visible.",
+        "2": "A bust, relief head, or partially preserved sculpted head is visible, but the three-dimensional or head-focused character is less exclusive.",
+        "1": "A sculpture contains a head that is not the main subject, or a painted or drawn head resembles a sculpture.",
+        "0": "No sculpted human head is visible."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q17",
+      "query_text": "mountain landscape",
+      "query_type": "simple_specification",
+      "information_need": "Find landscape images in which mountains form a visible defining element.",
+      "relevance_criteria": {
+        "3": "A landscape is clearly depicted and mountains are dominant or structurally central.",
+        "2": "Mountains are clearly present within a landscape but are not the dominant element.",
+        "1": "A landscape with hills, rocks, or ambiguous elevated terrain is visible, but mountains are uncertain.",
+        "0": "No mountain landscape is visible."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q18",
+      "query_text": "two figures",
+      "query_type": "simple_specification",
+      "information_need": "Find images whose central visual content consists of two figures.",
+      "relevance_criteria": {
+        "3": "Exactly two clearly distinguishable primary figures are depicted.",
+        "2": "Two principal figures are clear, but minor additional figures or ambiguous secondary forms are present.",
+        "1": "Figures are visible, but the image contains only one principal figure, more than two comparable figures, or an uncertain pair.",
+        "0": "No recognizable pair of figures."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q19",
+      "query_text": "geometric pattern",
+      "query_type": "simple_specification",
+      "information_need": "Find images containing a repeated or structured geometric pattern.",
+      "relevance_criteria": {
+        "3": "A repeated geometric pattern is visually dominant.",
+        "2": "Clear geometric ornament or patterned structure is present but not dominant.",
+        "1": "Individual geometric shapes occur without forming a clear pattern.",
+        "0": "No meaningful geometric pattern."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q20",
+      "query_text": "floral pattern",
+      "query_type": "simple_specification",
+      "information_need": "Find images containing a repeated floral or vegetal decorative pattern.",
+      "relevance_criteria": {
+        "3": "A repeated floral or vegetal pattern is visually dominant.",
+        "2": "Clear floral ornament is present, but repetition or dominance is limited.",
+        "1": "Flowers or plants are depicted without forming a pattern.",
+        "0": "No floral or vegetal pattern."
+      },
+      "language": "en",
+      "is_compositional": false,
+      "capability_tags": [
+        "simple_specification",
+        "attribute_binding"
+      ],
+      "progression_group": "Q11-Q20_simple_specification",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q21",
+      "query_text": "man wearing red clothing",
+      "query_type": "compositional",
+      "information_need": "Find images in which a man visibly wears red clothing.",
+      "relevance_criteria": {
+        "3": "A clearly recognizable man is visibly wearing red clothing.",
+        "2": "A male figure and red clothing are strongly indicated, but gender, clothing, or color binding is partly ambiguous.",
+        "1": "A man is present with red elsewhere in the image, or red clothing is worn by a person not recognizable as a man.",
+        "0": "No man wearing red clothing."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q22",
+      "query_text": "blue ceramic vessel",
+      "query_type": "compositional",
+      "information_need": "Find vessels that are both ceramic and visibly blue.",
+      "relevance_criteria": {
+        "3": "A vessel is clearly ceramic and blue is a defining color of the vessel.",
+        "2": "All three requirements are strongly suggested, but one attribute is visually uncertain or less prominent.",
+        "1": "Only one or two requirements are fulfilled.",
+        "0": "No meaningful match to vessel, ceramic material, and blue color."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q23",
+      "query_text": "person riding a horse",
+      "query_type": "compositional",
+      "information_need": "Find images showing a person mounted on and riding a horse.",
+      "relevance_criteria": {
+        "3": "A person is clearly mounted on a horse in a riding relationship.",
+        "2": "A mounted figure on a horse is highly plausible but partly obscured or stylized.",
+        "1": "A person and horse are both present, but the person is not riding the horse.",
+        "0": "No person-horse riding relationship."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q24",
+      "query_text": "person playing a musical instrument",
+      "query_type": "compositional",
+      "information_need": "Find images showing a person actively playing a musical instrument.",
+      "relevance_criteria": {
+        "3": "A person is clearly shown playing a recognizable musical instrument.",
+        "2": "A person holds an instrument in a plausible performance pose, but active playing is not completely clear.",
+        "1": "A person and instrument are present without a playing relationship, or the instrument appears alone.",
+        "0": "No person playing a musical instrument."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q25",
+      "query_text": "woman holding a child",
+      "query_type": "compositional",
+      "information_need": "Find images in which a woman holds or physically supports a child.",
+      "relevance_criteria": {
+        "3": "A clearly recognizable woman is visibly holding or supporting a child.",
+        "2": "A woman and child are in close physical contact and holding is highly plausible but partly obscured.",
+        "1": "A woman and child are both present without a clear holding relationship, or the holder is not clearly recognizable as a woman.",
+        "0": "No woman-child holding relationship."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q26",
+      "query_text": "group of people around a table",
+      "query_type": "compositional",
+      "information_need": "Find scenes containing a group of people spatially arranged around a table.",
+      "relevance_criteria": {
+        "3": "Three or more people are clearly positioned around a recognizable table.",
+        "2": "A group and table are present, but the around-table arrangement is partly obscured or incomplete.",
+        "1": "People and a table are present without a clear group arrangement, or only two people are involved.",
+        "0": "No group-around-table scene."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q27",
+      "query_text": "two figures facing each other",
+      "query_type": "compositional",
+      "information_need": "Find images with two principal figures oriented toward one another.",
+      "relevance_criteria": {
+        "3": "Exactly two principal figures clearly face one another.",
+        "2": "Two main figures appear mutually oriented, but direction or exclusivity is partly ambiguous or minor additional figures are present.",
+        "1": "Two figures are present but do not visibly face each other.",
+        "0": "No relevant pair of figures."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q28",
+      "query_text": "person kneeling before another figure",
+      "query_type": "compositional",
+      "information_need": "Find images in which one person kneels in front of and is oriented toward a second figure.",
+      "relevance_criteria": {
+        "3": "One person clearly kneels before and toward another recognizable figure.",
+        "2": "A kneeling person and second figure are visible, but orientation or before-relation is partly ambiguous.",
+        "1": "A kneeling person appears without a relevant second figure, or two figures are present without the kneeling relation.",
+        "0": "No kneeling-before-another-figure relation."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q29",
+      "query_text": "small figure in the background of a landscape",
+      "query_type": "compositional",
+      "information_need": "Find landscape images containing a small human figure positioned in the background.",
+      "relevance_criteria": {
+        "3": "A landscape is clearly depicted and a small human figure is visibly located in the background.",
+        "2": "A landscape and small figure are present, but depth or background placement is somewhat ambiguous.",
+        "1": "A landscape contains a figure that is not small or not in the background, or a small figure appears without a meaningful landscape.",
+        "0": "No relevant landscape-background-figure combination."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    },
+    {
+      "query_id": "Q30",
+      "query_text": "person in an interior",
+      "query_type": "compositional",
+      "information_need": "Find images in which a person is visibly situated inside an architectural interior.",
+      "relevance_criteria": {
+        "3": "A person is clearly located within a recognizable enclosed interior.",
+        "2": "A person and strong indoor cues are visible, but the interior is partial or less explicit.",
+        "1": "Only one requirement is clear: a person without a recognizable interior or an interior without a person.",
+        "0": "No person-in-interior combination."
+      },
+      "language": "en",
+      "is_compositional": true,
+      "capability_tags": [
+        "compositional",
+        "relation_or_multi_attribute_binding"
+      ],
+      "progression_group": "Q21-Q30_compositional",
+      "selection_basis": "Frozen evaluation query set specified for muse_bachelor_main_v1.",
+      "corpus_check_status": "checked_against_active_muse_corpus_for_evaluation_relevance_judgment",
+      "notes": "Raw English query text; no prompt prefix or template expansion."
+    }
+  ]
+}

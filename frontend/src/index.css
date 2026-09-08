@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mannheim-red: #C90000;
+  --mannheim-black: #000000;
+  --mannheim-gray-10: #eeeeef;
+  --mannheim-gray-20: #ddddde;
+  --mannheim-gray-30: #cccccd;
+  --mannheim-border: #dadde1;
+  --mannheim-page: #f4f5f6;
+  --mannheim-surface: #ffffff;
+
+  color: var(--mannheim-black);
+  background: var(--mannheim-page);
+  font-family: Kievit, Arial, Helvetica, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--mannheim-red);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .mannheim-panel,
+  .mannheim-card {
+    @apply border bg-white;
+    border-color: var(--mannheim-border);
+    border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  }
+
+  .mannheim-label {
+    @apply text-xs font-semibold uppercase tracking-normal;
+    color: rgba(0, 0, 0, 0.72);
+  }
+
+  .mannheim-chip {
+    @apply inline-flex min-w-0 items-center gap-2 border bg-white px-2.5 py-1 text-xs font-medium text-black;
+    border-color: var(--mannheim-border);
+    border-radius: 999px;
+  }
+
+  .mannheim-statusbar {
+    @apply flex min-w-0 flex-wrap items-center gap-x-4 gap-y-2 text-xs text-black/70;
+  }
+
+  .mannheim-button-primary {
+    @apply inline-flex items-center justify-center gap-2 border px-4 font-semibold text-white transition disabled:cursor-not-allowed disabled:opacity-45;
+    background: var(--mannheim-red);
+    border-color: var(--mannheim-red);
+    border-radius: 6px;
+  }
+
+  .mannheim-button-primary:hover:not(:disabled),
+  .mannheim-button-primary:focus-visible {
+    background: #990000;
+    border-color: #990000;
+  }
+
+  .mannheim-button-secondary {
+    @apply inline-flex items-center justify-center gap-2 border bg-white px-4 font-semibold transition disabled:cursor-not-allowed disabled:opacity-45;
+    border-color: var(--mannheim-border);
+    color: var(--mannheim-black);
+    border-radius: 6px;
+  }
+
+  .mannheim-button-secondary:hover:not(:disabled),
+  .mannheim-button-secondary:focus-visible {
+    border-color: var(--mannheim-red);
+    color: var(--mannheim-red);
+  }
+
+  .mannheim-field {
+    @apply w-full border bg-white text-base outline-none transition disabled:cursor-not-allowed;
+    border-color: var(--mannheim-border);
+    border-radius: 6px;
+    color: var(--mannheim-black);
+  }
+
+  .mannheim-field:focus {
+    border-color: var(--mannheim-red);
+    box-shadow: 0 0 0 3px rgba(201, 0, 0, 0.12);
+  }
+
+  .clamp-1 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .clamp-2 {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  .break-anywhere {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .model-value-row {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(0, auto) minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+}

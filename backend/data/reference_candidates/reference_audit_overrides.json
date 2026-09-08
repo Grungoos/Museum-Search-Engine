@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "overrides": [
+    {
+      "image_id": "met_365313",
+      "filename": "met_365313.jpg",
+      "flag": "near_duplicate:near_t8_006",
+      "decision": "false_positive",
+      "scope": "evaluation_reference_catalog",
+      "reviewer": "Volker Jovanovic",
+      "review_date": "2026-07-10",
+      "rationale": "Die manuelle Sichtprüfung zeigt unterschiedliche Werke, Medien, Motive und Layouts. Die Gruppierung beruht auf einer ähnlichen groben Helligkeits- und Rechteckstruktur und stellt kein tatsächliches Near-Duplicate dar."
+    }
+  ]
+}

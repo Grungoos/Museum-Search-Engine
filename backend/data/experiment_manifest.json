@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "muse_bachelor_main_v1",
+  "status": "frozen",
+  "corpus": {
+    "expected_image_count": 2000,
+    "expected_sources": {
+      "met": 1000,
+      "cleveland": 1000
+    },
+    "expected_corpus_version": "muse_eval_corpus_v2_audited",
+    "corpus_fingerprint": "e317c7733ab400664d263bbaa711e0cef73161cf9120424a573079b430ca97a8",
+    "metadata_sha256": "6c39b967a8940c53c68ddcf7fc89cf88f465bf0869a5c78ea5e110f3223f2ddf"
+  },
+  "query_catalog_path": "data/query_catalog.evaluation.json",
+  "reference_catalog_path": "data/reference_catalog.evaluation.json",
+  "catalogs": {
+    "query_catalog": {
+      "path": "data/query_catalog.evaluation.json",
+      "catalog_id": "muse_text_queries_v1",
+      "version": "1.0",
+      "status": "frozen",
+      "count": 30,
+      "sha256": "c60b9c4d5c7f2a16757619e2eacf601a5025f2f8ea32bb1209aa2a597aecfd7e"
+    },
+    "reference_catalog": {
+      "path": "data/reference_catalog.evaluation.json",
+      "catalog_id": "muse_reference_images_v1",
+      "version": "1.2",
+      "status": "frozen",
+      "count": 16,
+      "sha256": "941f5342bc91c76cd6b6cac62e50bfe931bf34658751839b0fc14fe5b7da74aa"
+    }
+  },
+  "text_to_image": {
+    "enabled": true,
+    "top_k": 10,
+    "text_strategy": "raw",
+    "query_language": "en",
+    "source_filters": [
+      "met",
+      "cleveland"
+    ],
+    "vlm_model_ids": [
+      "openai_clip_vit_b_16",
+      "openclip_vit_b_16_laion2b_s34b_b88k",
+      "siglip2_base_patch16_224"
+    ],
+    "include_bm25": true,
+    "bm25_baseline_id": "bm25_metadata_v1"
+  },
+  "image_to_image": {
+    "enabled": true,
+    "top_k": 10,
+    "source_filters": [
+      "met",
+      "cleveland"
+    ],
+    "exclude_reference_image": true,
+    "vlm_model_ids": [
+      "openai_clip_vit_b_16",
+      "openclip_vit_b_16_laion2b_s34b_b88k",
+      "siglip2_base_patch16_224"
+    ]
+  },
+  "execution_policy": {
+    "require_full_experiment_freeze_before_any_run": true
+  },
+  "models": {
+    "openai_clip_vit_b_16": {
+      "family": "clip",
+      "architecture": "ViT-B/16",
+      "resolution": 224,
+      "patch_size": 16,
+      "expected_embedding_dim": 512,
+      "load_spec_type": "openai_clip",
+      "pretrained": "openai",
+      "loader_name": "ViT-B/16"
+    },
+    "openclip_vit_b_16_laion2b_s34b_b88k": {
+      "family": "openclip",
+      "architecture": "ViT-B-16",
+      "resolution": 224,
+      "patch_size": 16,
+      "expected_embedding_dim": 512,
+      "load_spec_type": "open_clip_pretrained",
+      "pretrained": "laion2b_s34b_b88k",
+      "loader_name": "ViT-B-16",
+      "hf_model_id": "laion/CLIP-ViT-B-16-laion2B-s34B-b88K"
+    },
+    "siglip2_base_patch16_224": {
+      "family": "siglip2",
+      "architecture": "SigLIP 2 Base Patch16",
+      "resolution": 224,
+      "patch_size": 16,
+      "expected_embedding_dim": 768,
+      "load_spec_type": "hf_transformers",
+      "pretrained": "google/siglip2-base-patch16-224",
+      "hf_model_id": "google/siglip2-base-patch16-224"
+    }
+  },
+  "retrieval": {
+    "similarity": "cosine",
+    "normalize_image_embeddings": true,
+    "normalize_text_embeddings": true,
+    "compare_raw_scores_across_models": false,
+    "fine_tuning": false,
+    "quantization": false
+  },
+  "evaluation": {
+    "relevance_scale": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "primary_rater_id": "rater_primary_01",
+    "secondary_rater_id": "rater_secondary_01",
+    "secondary_sample": {
+      "unit": "task_image_pair",
+      "fraction": 0.25,
+      "stratify_by": "task_id",
+      "rounding": "ceil",
+      "seed": 42
+    },
+    "agreement": {
+      "metric": "weighted_cohen_kappa",
+      "weighting": "linear",
+      "report_exact_agreement": true,
+      "report_within_one_category": true,
+      "confidence_level": 0.95,
+      "confidence_interval_method": "stratified_paired_percentile_bootstrap",
+      "bootstrap_repetitions": 10000,
+      "bootstrap_seed": 42
+    },
+    "retrieval_metrics_source": "primary_rater_only"
+  }
+}
