@@ -2,6 +2,12 @@
 
 MUSE is a research prototype for searching museum digitized collections. The project combines BM25-based metadata search with several vision-language models and supports both text-to-image and image-to-image retrieval.
 
+<p align="center">
+  <img src="docs/muse_search.png" width="820" alt="MUSE search interface: model and index settings on the left, the text query 'still life with fruit' at the top, and the first three ranked results with title, artist, object type, and museum.">
+</p>
+
+*Text-to-image search in MUSE with OpenAI CLIP ViT-B/16 (the interface is in German). Object images: The Metropolitan Museum of Art and the Cleveland Museum of Art, open access.*
+
 The following models are used in particular for the main evaluation of the bachelor's thesis:
 
 - OpenAI CLIP ViT-B/16
